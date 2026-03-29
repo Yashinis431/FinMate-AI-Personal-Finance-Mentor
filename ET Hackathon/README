@@ -1,0 +1,37 @@
+# 💰 FinMate AI – Personal Finance Mentor
+
+## 🚀 Problem
+95% of Indians lack proper financial planning and rely on expensive advisors.
+
+## 💡 Solution
+FinMate AI is an AI-powered personal finance mentor that helps users:
+- Analyze financial health
+- Plan investments using SIP
+- Get real-time financial advice via chatbot
+
+## ⚙️ Features
+- 🧠 Money Health Score
+- 📈 SIP Goal Planner
+- 🤖 AI Chatbot Assistant
+- 📊 Expense Analyzer
+
+## 🏗️ Architecture
+User Input → Processing Engine → 
+- Score Module
+- SIP Calculator
+- AI Advisor
+→ Dashboard Output
+
+## 🧠 Tech Stack
+- Python
+- Streamlit
+- Matplotlib
+
+## 📊 Impact
+- Saves ₹25,000/year advisory cost
+- Improves financial awareness and decision-making
+- Accessible to all users
+
+## ▶️ How to Run
+```bash
+streamlit run app.py
